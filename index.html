@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Bosque &amp; Cacao</title>
+  <meta name="description"
+    content="Heladería artesanal en Miraflores, Lima. Helados hechos a mano con ingredientes naturales.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-nombre">Bosque &amp; Cacao</span>
+        <span class="logo-sub">HELADERÍA ARTESANAL</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html" class="activo" aria-current="page">Inicio</a>
+        <a href="carta.html">Carta</a>
+        <a href="arma-tu-helado.html">Arma tu helado</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <button type="button" class="nav-login" id="abrir-login">Iniciar sesión</button>
+      </nav>
+      <a href="carrito.html" class="cart-btn" aria-label="Ver carrito">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.4" />
+          <circle cx="18" cy="20" r="1.4" />
+          <path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6" />
+        </svg>
+        Carrito <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-texto">
+          <span class="eyebrow">Natural por origen. Artesanal por elección.</span>
+          <h1>Un pequeño placer.<br>Naturalmente nuestro.</h1>
+          <p>Helados hechos a mano, con ingredientes de verdad y el tiempo que cada sabor merece.</p>
+          <div class="botones">
+            <a href="carta.html" class="btn btn-comprar">Ver carta ↗</a>
+            <a href="arma-tu-helado.html" class="btn btn-borde-claro">Arma tu helado</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="container promo-inner">
+        <span class="eyebrow" style="margin:0;color:inherit">Un momento para compartir</span>
+        <span class="promo-titulo">2x1 en helados artesanales</span>
+        <span class="promo-condicion">Lun–Jue · en tienda y delivery · termina en</span>
+        <span class="contador" id="contador">02:15:30</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="encabezado-seccion">
+          <div>
+            <span class="eyebrow">Los favoritos del barrio</span>
+            <h2>Sabores más pedidos</h2>
+          </div>
+          <a href="carta.html">Explorar toda la carta ↗</a>
+        </div>
+        <div class="grid-productos" id="favoritos"></div>
+      </div>
+    </section>
+
+    <section class="section band-verde">
+      <div class="container dos-columnas">
+        <div class="arma-foto">
+          <img src="img/creacion.jpg" alt="Tarrina con pistacho y chocolate">
+          <span class="badge badge-mas-vendido">SOLO EN BOSQUE &amp; CACAO</span>
+        </div>
+        <div>
+          <span class="eyebrow">A tu gusto, de principio a fin</span>
+          <h2>Tu helado. Tus reglas.</h2>
+          <p class="lead" style="color:#E1EADC">Elige la base, combina dos sabores y termina con tus toppings favoritos.
+          </p>
+          <ol class="pasos">
+            <li><span>01</span>Elige tu base: tarrina, cucurucho o vaso waffle</li>
+            <li><span>02</span>Combina 2 sabores de la carta</li>
+            <li><span>03</span>Dale el toque final con toppings</li>
+          </ol>
+          <div class="botones" style="align-items:center">
+            <a href="arma-tu-helado.html" class="btn btn-comprar">Crear mi helado ↗</a>
+            <span style="color:#CFE0C8;font-size:13px">Desde <strong style="color:#fff;font-size:18px">S/
+                16.00</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-salvia">
+      <div class="container encabezado-seccion" style="margin:0;align-items:center">
+        <div style="max-width:620px">
+          <span class="eyebrow">De la naturaleza a tu cuchara</span>
+          <h2>Lo bueno no necesita artificios.</h2>
+          <p class="lead">Ingredientes de temporada, productores cercanos y mucho oficio. Así de sencillo. Así de
+            nuestro.</p>
+        </div>
+        <a href="nosotros.html" class="btn btn-borde">Conoce nuestra historia ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-marca">Bosque &amp; Cacao</span>
+          <p>Pequeños lotes. Grandes momentos.<br>Helados hechos con calma y naturaleza.</p>
+        </div>
+        <div class="footer-col">
+          <strong>Visítanos</strong>
+          <span>Calle Los Bosques 128, Miraflores, Lima</span>
+          <span>Lun–Jue · 13:00–21:00</span>
+          <span>Vie–Dom · 12:00–22:00</span>
+        </div>
+        <nav class="footer-col" aria-label="Pie de página">
+          <strong>Explora</strong>
+          <a href="index.html">Inicio</a>
+          <a href="carta.html">Carta</a>
+          <a href="arma-tu-helado.html">Arma tu helado</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="footer-col">
+          <strong>Sigamos cerca</strong>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="mailto:hola@bosqueycacao.pe">hola@bosqueycacao.pe</a>
+        </div>
+      </div>
+
+      <div class="footer-pagos">
+        <strong>Paga como prefieras</strong>
+        <img src="img/yape.png" alt="Yape">
+        <img src="img/plin.png" alt="Plin">
+        <span class="pago-chip">Tarjeta</span>
+        <span class="pago-chip">Efectivo</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bosque &amp; Cacao. Hecho con cariño en Lima.</span>
+        <nav aria-label="Legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+          <a href="#">Términos y condiciones</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float"
+    href="https://wa.me/51900000000?text=Hola%20Bosque%20%26%20Cacao%2C%20quiero%20hacer%20un%20pedido" target="_blank"
+    rel="noopener" aria-label="Pide por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E3A13B" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5 5 15.9a8.4 8.4 0 1 1 15.5-4.3z" />
+      <path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-2-1-1 .8a4.6 4.6 0 0 1-2.9-2.9l.8-1-1-2z" />
+    </svg>
+    <span>Pide por WhatsApp</span>
+  </a>
+
+  <dialog id="popup-navidad" class="popup-navidad" aria-labelledby="popup-navidad-titulo">
+    <form method="dialog">
+      <button class="popup-cerrar" aria-label="Cerrar anuncio">&times;</button>
+    </form>
+    <span class="popup-copos" aria-hidden="true">❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅</span>
+    <img src="img/helado-navidad.jpg" alt="Copa de helado navideño con fruta confitada y pasas, estilo panetón, junto a ramas de pino" class="popup-img">
+    <div class="popup-cuerpo">
+      <p class="popup-cinta">Edición navideña</p>
+      <h2 id="popup-navidad-titulo">Nuevo sabor especial de Navidad</h2>
+      <p>Disfrútalo esta temporada: estará disponible <strong>solo por estas fechas</strong>.</p>
+      <a class="popup-boton" href="carta.html">¡Quiero probarlo!</a>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta | Bosque &amp; Cacao</title>
+  <meta name="description" content="Nuestra carta de helados artesanales: cremas, frutales, sin azúcar y especiales.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-nombre">Bosque &amp; Cacao</span>
+        <span class="logo-sub">HELADERÍA ARTESANAL</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html" class="activo" aria-current="page">Carta</a>
+        <a href="arma-tu-helado.html">Arma tu helado</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <button type="button" class="nav-login" id="abrir-login">Iniciar sesión</button>
+      </nav>
+      <a href="carrito.html" class="cart-btn" aria-label="Ver carrito">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.4" />
+          <circle cx="18" cy="20" r="1.4" />
+          <path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6" />
+        </svg>
+        Carrito <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Nuestra carta</span>
+        <h1>Siempre hay un sabor para ti.</h1>
+        <p class="lead">Pequeños lotes, ingredientes honestos y nuevas razones para volver.</p>
+
+        <div class="barra-filtros">
+          <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría">
+            <button class="pill activo" data-categoria="Todos">Todos</button>
+            <button class="pill" data-categoria="Cremas">Cremas</button>
+            <button class="pill" data-categoria="Frutales">Frutales</button>
+            <button class="pill" data-categoria="Sin azúcar">Sin azúcar</button>
+            <button class="pill" data-categoria="Especiales">Especiales</button>
+          </div>
+          <label for="buscador" class="sr-only">Buscar sabor</label>
+          <input type="search" id="buscador" class="buscador" placeholder="Busca tu próximo favorito…">
+        </div>
+
+        <div class="info-resultados">
+          <span id="resultados">6 sabores</span>
+          <span>Precio por tarrina individual</span>
+        </div>
+
+        <div class="grid-productos" id="lista-productos"></div>
+
+        <div class="vacio" id="sin-resultados" hidden>
+          <h3>No encontramos ese sabor… todavía.</h3>
+          <p class="card-desc">Prueba con otra palabra o revisa todas las categorías.</p>
+        </div>
+
+        <p class="lead" style="text-align:center;margin-top:48px">Pregunta por nuestros sabores del día. Alérgenos
+          disponibles en tienda.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-marca">Bosque &amp; Cacao</span>
+          <p>Pequeños lotes. Grandes momentos.<br>Helados hechos con calma y naturaleza.</p>
+        </div>
+        <div class="footer-col">
+          <strong>Visítanos</strong>
+          <span>Calle Los Bosques 128, Miraflores, Lima</span>
+          <span>Lun–Jue · 13:00–21:00</span>
+          <span>Vie–Dom · 12:00–22:00</span>
+        </div>
+        <nav class="footer-col" aria-label="Pie de página">
+          <strong>Explora</strong>
+          <a href="index.html">Inicio</a>
+          <a href="carta.html">Carta</a>
+          <a href="arma-tu-helado.html">Arma tu helado</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="footer-col">
+          <strong>Sigamos cerca</strong>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="mailto:hola@bosqueycacao.pe">hola@bosqueycacao.pe</a>
+        </div>
+      </div>
+
+      <div class="footer-pagos">
+        <strong>Paga como prefieras</strong>
+        <img src="img/yape.png" alt="Yape">
+        <img src="img/plin.png" alt="Plin">
+        <span class="pago-chip">Tarjeta</span>
+        <span class="pago-chip">Efectivo</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bosque &amp; Cacao. Hecho con cariño en Lima.</span>
+        <nav aria-label="Legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+          <a href="#">Términos y condiciones</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float"
+    href="https://wa.me/51900000000?text=Hola%20Bosque%20%26%20Cacao%2C%20quiero%20hacer%20un%20pedido" target="_blank"
+    rel="noopener" aria-label="Pide por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E3A13B" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5 5 15.9a8.4 8.4 0 1 1 15.5-4.3z" />
+      <path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-2-1-1 .8a4.6 4.6 0 0 1-2.9-2.9l.8-1-1-2z" />
+    </svg>
+    <span>Pide por WhatsApp</span>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/carta.js"></script>
+</body>
+
+</html>

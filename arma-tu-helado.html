@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arma tu helado | Bosque &amp; Cacao</title>
+  <meta name="description" content="Arma tu helado: elige base, combina dos sabores y añade toppings. Desde S/ 16.00 en Bosque &amp; Cacao.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-nombre">Bosque &amp; Cacao</span>
+        <span class="logo-sub">HELADERÍA ARTESANAL</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html">Carta</a>
+        <a href="arma-tu-helado.html" class="activo" aria-current="page">Arma tu helado</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <button type="button" class="nav-login" id="abrir-login">Iniciar sesión</button>
+      </nav>
+      <a href="carrito.html" class="cart-btn" aria-label="Ver carrito">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.4" />
+          <circle cx="18" cy="20" r="1.4" />
+          <path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6" />
+        </svg>
+        Carrito <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">A tu gusto, de principio a fin</span>
+        <h1>Tu helado. Tus reglas.</h1>
+        <p class="lead">Elige la base, combina dos sabores y termina con tus toppings favoritos. Desde S/ 16.00.</p>
+
+        <form id="form-armar" class="armador">
+          <div class="armador-pasos">
+          <fieldset class="grupo-opciones">
+            <legend class="paso-titulo"><span class="paso-num">1</span>Elige tu base</legend>
+            <p class="paso-ayuda">Tarrina y cucurucho van incluidos; el vaso waffle suma S/ 3.00.</p>
+            <div class="opciones">
+              <label class="opcion">
+                <input type="radio" name="base" value="Tarrina" checked>
+                <span>Tarrina<small>Incluida</small></span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="base" value="Cucurucho">
+                <span>Cucurucho<small>Incluido</small></span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="base" value="Vaso waffle">
+                <span>Vaso waffle<small>+ S/ 3.00</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-opciones">
+            <legend class="paso-titulo"><span class="paso-num">2</span>Combina 2 sabores</legend>
+            <p class="paso-ayuda">Elige exactamente 2 sabores de la carta. <span id="contador-sabores">0 de 2 seleccionados</span></p>
+            <div class="opciones opciones-sabores">
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Pistacho siciliano">
+                <span>Pistacho siciliano<small>Incluido en el precio base</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Chocolate de origen">
+                <span>Chocolate de origen<small>Incluido en el precio base</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Mango &amp; maracuyá">
+                <span>Mango &amp; maracuyá<small>Incluido en el precio base</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Vainilla de Madagascar">
+                <span>Vainilla de Madagascar<small>Incluido en el precio base</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Limón de la huerta">
+                <span>Limón de la huerta<small>Incluido en el precio base</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="sabor" value="Caramelo & nuez">
+                <span>Caramelo &amp; nuez<small>Incluido en el precio base</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-opciones">
+            <legend class="paso-titulo"><span class="paso-num">3</span>Dale el toque final</legend>
+            <p class="paso-ayuda">Cada topping suma S/ 2.00. Es opcional.</p>
+            <div class="opciones">
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Salsa de chocolate">
+                <span>Salsa de chocolate<small>+ S/ 2.00</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Nueces">
+                <span>Nueces<small>+ S/ 2.00</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Frutos rojos">
+                <span>Frutos rojos<small>+ S/ 2.00</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Virutas de cacao">
+                <span>Virutas de cacao<small>+ S/ 2.00</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Crumble de galleta">
+                <span>Crumble de galleta<small>+ S/ 2.00</small></span>
+              </label>
+              <label class="opcion">
+                <input type="checkbox" name="topping" value="Miel de abeja">
+                <span>Miel de abeja<small>+ S/ 2.00</small></span>
+              </label>
+            </div>
+          </fieldset>
+          </div>
+
+          <aside class="resumen" aria-label="Resumen de tu helado">
+            <img src="img/creacion.jpg" alt="Tarrina con pistacho y chocolate">
+            <div class="resumen-body">
+              <h2>Tu creación</h2>
+              <div class="fila"><span>Base</span><span id="res-base">Tarrina</span></div>
+              <div class="fila"><span>Sabores</span><span id="res-sabores">—</span></div>
+              <div class="fila"><span>Toppings</span><span id="res-toppings">Sin toppings</span></div>
+              <div class="fila fila-total"><span>Total</span><span class="total" id="res-total">S/ 16.00</span></div>
+              <button type="button" class="btn btn-comprar" id="btn-agregar" disabled>Elige 2 sabores para continuar</button>
+              <p class="nota" id="nota" aria-live="polite">Precio base S/ 16.00 con 2 sabores.</p>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <section class="section band-salvia">
+      <div class="container beneficios">
+        <div>
+          <h3>Pequeños lotes</h3>
+          <p>Cada sabor se prepara con calma y ingredientes honestos.</p>
+        </div>
+        <div>
+          <h3>Tú decides</h3>
+          <p>Dos sabores, tu base y los toppings que más te gusten.</p>
+        </div>
+        <div>
+          <h3>Listo para pedir</h3>
+          <p>Agrégalo al carrito y págalo con Yape, Plin, tarjeta o efectivo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-marca">Bosque &amp; Cacao</span>
+          <p>Pequeños lotes. Grandes momentos.<br>Helados hechos con calma y naturaleza.</p>
+        </div>
+        <div class="footer-col">
+          <strong>Visítanos</strong>
+          <span>Calle Los Bosques 128, Miraflores, Lima</span>
+          <span>Lun–Jue · 13:00–21:00</span>
+          <span>Vie–Dom · 12:00–22:00</span>
+        </div>
+        <nav class="footer-col" aria-label="Pie de página">
+          <strong>Explora</strong>
+          <a href="index.html">Inicio</a>
+          <a href="carta.html">Carta</a>
+          <a href="arma-tu-helado.html">Arma tu helado</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="footer-col">
+          <strong>Sigamos cerca</strong>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="mailto:hola@bosqueycacao.pe">hola@bosqueycacao.pe</a>
+        </div>
+      </div>
+
+      <div class="footer-pagos">
+        <strong>Paga como prefieras</strong>
+        <img src="img/yape.png" alt="Yape">
+        <img src="img/plin.png" alt="Plin">
+        <span class="pago-chip">Tarjeta</span>
+        <span class="pago-chip">Efectivo</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bosque &amp; Cacao. Hecho con cariño en Lima.</span>
+        <nav aria-label="Legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+          <a href="#">Términos y condiciones</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float"
+    href="https://wa.me/51900000000?text=Hola%20Bosque%20%26%20Cacao%2C%20quiero%20hacer%20un%20pedido" target="_blank"
+    rel="noopener" aria-label="Pide por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E3A13B" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5 5 15.9a8.4 8.4 0 1 1 15.5-4.3z" />
+      <path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-2-1-1 .8a4.6 4.6 0 0 1-2.9-2.9l.8-1-1-2z" />
+    </svg>
+    <span>Pide por WhatsApp</span>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/arma.js"></script>
+</body>
+
+</html>
